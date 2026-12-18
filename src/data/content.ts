@@ -6,11 +6,10 @@ export const profile = {
   email: 'gondalshoaib4444@gmail.com',
   phone: '(785) 317-5180',
   statement:
-    'I work between research and engineering — machine-checked proofs in Coq on one side, production systems and AI agents on the other.',
+    'I study reinforcement learning and explore how it can improve large language models and autonomous agents.',
   bio: [
-    'I am a graduate researcher at Kansas State University, where I am completing an MS in Computer Science with a 4.0 GPA and graduating in December 2027. My work in the Koncordant Lab centers on a formally verified reasoner written in Coq.',
+    'I am a graduate researcher at Kansas State University, where I am completing an MS in Computer Science with a 4.0 GPA and graduating in December 2027. My current research interests include reinforcement learning for large language models (LLMs) and how autonomous agents learn to make decisions over multiple steps.',
     'Before graduate school I spent a year at Qualitex Trading maintaining a business-critical platform, building Laravel and Node services across an ecosystem of five interconnected applications, and designing algorithms to keep it fast and reliable.',
-    'The common thread is correctness: I like problems where the answer has to be provably right, not just plausible.',
   ],
   footnote:
     'Outside of research I have solved 1550+ algorithmic problems and qualified for Meta Hacker Cup Round 2 in 2022 and 2023.',
@@ -53,10 +52,10 @@ export const research: Role[] = [
     location: 'Manhattan, KS',
     period: 'May 2026 — Present',
     points: [
-      'Working with Dr. Hande McGinty and Dr. Atalay Mert Ileri on a formally verified reasoner implemented in Coq.',
-      'Developing machine-checked proofs of mathematical and algorithmic correctness to strengthen the theoretical foundations of the system.',
+      'Studying reinforcement learning foundations, with an emphasis on how agents learn from feedback.',
+      'Exploring reinforcement learning methods for large language models and autonomous agents.',
     ],
-    stack: ['Coq', 'Formal Verification', 'Proof Engineering'],
+    stack: ['Reinforcement Learning', 'LLMs', 'Autonomous Agents'],
   },
   {
     role: 'Graduate Teaching Assistant',
@@ -131,6 +130,17 @@ export const projects: Project[] = [
     stack: ['Python', 'FastAPI', 'React', 'TypeScript', 'Multi-Agent AI', 'RAG'],
   },
   {
+    name: 'AdProof',
+    period: '2026',
+    blurb:
+      'A tool that verifies claims in text and image ads against product documentation and advertising platform policies.',
+    points: [
+      'Combined keyword and embedding search to retrieve evidence from company documents and checked claims against that evidence and selected Google Ads policies.',
+      'Used separate agents to verify ads, propose copy revisions, and recheck the revised ads, with unresolved claims flagged for human review.',
+    ],
+    stack: ['Python', 'Gemini', 'uAgents', 'RAG', 'SQLite', 'Sentry'],
+  },
+  {
     name: 'KompAI',
     period: 'Feb 2026',
     blurb:
@@ -156,7 +166,7 @@ export const projects: Project[] = [
 export const skills = [
   {
     group: 'Languages',
-    items: ['TypeScript', 'Python', 'OCaml', 'Coq', 'JavaScript', 'PHP', 'SQL', 'Java', 'C++'],
+    items: ['TypeScript', 'Python', 'OCaml', 'JavaScript', 'PHP', 'SQL', 'Java', 'C++'],
   },
   {
     group: 'Systems & Backend',
@@ -168,6 +178,6 @@ export const skills = [
   },
   {
     group: 'Research Interests',
-    items: ['Formal Verification', 'Proof Assistants', 'Algorithms', 'Multi-Agent AI', 'RAG'],
+    items: ['Reinforcement Learning', 'LLMs', 'Autonomous Agents', 'Algorithms', 'Multi-Agent AI', 'RAG'],
   },
 ]
