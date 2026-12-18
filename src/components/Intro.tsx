@@ -18,17 +18,12 @@ export function Intro() {
 
         <motion.h1
           variants={item}
-          className="font-display mt-6 max-w-2xl text-4xl leading-[1.12] font-extralight tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]"
+          className="font-display mt-6 max-w-3xl text-3xl leading-[1.12] font-extralight tracking-tight text-balance sm:text-4xl lg:text-5xl"
         >
-          {profile.role}
+          I have built backend services, REST APIs, and applications backed by relational databases. My current research
+          explores <em className="text-accent italic">reinforcement learning</em> for large language models and autonomous
+          agents.
         </motion.h1>
-
-        <motion.p
-          variants={item}
-          className="mt-8 max-w-xl border-l pl-5 text-base leading-relaxed text-pretty text-muted"
-        >
-          I have built backend services, REST APIs, and applications backed by relational databases. My current research explores reinforcement learning for large language models and autonomous agents.
-        </motion.p>
 
         <motion.div variants={item} className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
           <a
