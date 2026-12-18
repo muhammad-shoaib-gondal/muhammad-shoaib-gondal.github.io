@@ -20,7 +20,7 @@ export function Intro() {
           variants={item}
           className="font-display mt-6 max-w-2xl text-4xl leading-[1.12] font-extralight tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]"
         >
-          Exploring <em className="text-accent italic">reinforcement learning</em> for language models and autonomous agents.
+          {profile.role}
         </motion.h1>
 
         <motion.p
