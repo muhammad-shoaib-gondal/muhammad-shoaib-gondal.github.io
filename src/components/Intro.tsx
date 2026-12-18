@@ -1,6 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowDown, ArrowUpRight } from 'lucide-react'
-import { education, links, profile } from '../data/content'
+import { links, profile } from '../data/content'
 
 const container = { hidden: {}, show: { transition: { staggerChildren: 0.09, delayChildren: 0.15 } } }
 const item = {
@@ -27,7 +27,7 @@ export function Intro() {
           variants={item}
           className="mt-8 max-w-xl border-l pl-5 text-base leading-relaxed text-pretty text-muted"
         >
-          {education.degree} at {education.school}, <strong className="font-medium text-[var(--fg)]">graduating December 2027</strong>.
+          I have built backend services, REST APIs, and applications backed by relational databases. My current research explores reinforcement learning for large language models and autonomous agents.
         </motion.p>
 
         <motion.div variants={item} className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
