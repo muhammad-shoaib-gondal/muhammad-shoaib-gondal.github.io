@@ -20,16 +20,14 @@ export function Intro() {
           variants={item}
           className="font-display mt-6 max-w-2xl text-4xl leading-[1.12] font-extralight tracking-tight text-balance sm:text-5xl lg:text-[3.4rem]"
         >
-          Building software that is <em className="text-accent italic">provably</em> correct — from Coq
-          proofs to production systems.
+          Exploring <em className="text-accent italic">reinforcement learning</em> for language models and autonomous agents.
         </motion.h1>
 
         <motion.p
           variants={item}
           className="mt-8 max-w-xl border-l pl-5 text-base leading-relaxed text-pretty text-muted"
         >
-          {education.degree} at {education.school}, <strong className="font-medium text-[var(--fg)]">graduating December 2027</strong>. Currently
-          researching formally verified reasoning in the Koncordant Lab.
+          {education.degree} at {education.school}, <strong className="font-medium text-[var(--fg)]">graduating December 2027</strong>.
         </motion.p>
 
         <motion.div variants={item} className="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3">
