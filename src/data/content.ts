@@ -1,7 +1,7 @@
 export const profile = {
   name: 'Muhammad Shoaib Gondal',
   shortName: 'Shoaib',
-  role: 'Researcher & Engineer',
+  role: 'Software Engineer & Researcher',
   location: 'Manhattan, KS, USA',
   email: 'gondalshoaib4444@gmail.com',
   phone: '(785) 317-5180',
@@ -17,7 +17,7 @@ export const profile = {
 
 export const links = {
   github: 'https://github.com/muhammad-shoaib-gondal',
-  linkedin: 'https://www.linkedin.com/',
+  linkedin: 'https://www.linkedin.com/in/muhammad--shoaib/',
   resume: '/Shoaib_Gondal_Resume.pdf',
 }
 
